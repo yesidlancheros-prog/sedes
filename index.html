@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kumba</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f3f5f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #1e2a78;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 800px;
+      margin: 30px auto;
+    }
+
+    .sede {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin-bottom: 25px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .sede img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .sede-info {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .sede-info h3 {
+      margin: 10px 0;
+      color: #1e2a78;
+    }
+
+    .sede-info p {
+      color: #444;
+      font-size: 0.9rem;
+    }
+
+    .sede button {
+      background-color: #1e2a78;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background-color 0.3s;
+    }
+
+    .sede button:hover {
+      background-color: #3040a1;
+    }
+
+    .calendario {
+      display: none;
+      padding: 15px;
+      background-color: #f8f9ff;
+      border-top: 2px solid #1e2a78;
+    }
+
+    .clase {
+      background-color: white;
+      padding: 10px 15px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .clase strong {
+      color: #1e2a78;
+    }
+
+    .btn-inscribir {
+      background-color: #ff6b35;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      float: right;
+    }
+
+    .btn-inscribir:hover {
+      background-color: #e05a2d;
+    }
+  </style>
+</head>
+<body>
+  <header>Kumba</header>
+
+  <div class="container">
+
+    <!-- SEDE 1 -->
+    <div class="sede">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Chapinero">
+      <div class="sede-info">
+        <h3>Chapinero</h3>
+        <p>📍 Calle 85 #7 – 13, Carrera, Bogotá D.C.</p>
+        <button onclick="toggleCalendario('cal1')">Ver sede</button>
+      </div>
+      <div id="cal1" class="calendario">
+        <h4>Clases disponibles</h4>
+        <div class="clase">
+          <strong>Zumba</strong> - Lunes 9:00 AM <br>
+          Profesor: Ana López
+          <button class="btn-inscribir">Inscribirse</button>
+        </div>
+        <div class="clase">
+          <strong>Funcional</strong> - Miércoles 6:00 PM <br>
+          Profesor: Diego Torres
+          <button class="btn-inscribir">Inscribirse</button>
+        </div>
+        <div class="clase">
+          <strong>Yoga</strong> - Viernes 8:00 AM <br>
+          Profesor: Camila Ruiz
+          <button class="btn-inscribir">Inscribirse</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEDE 2 -->
+    <div class="sede">
+      <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c" alt="Colina">
+      <div class="sede-info">
+        <h3>Colina</h3>
+        <p>📍 Av. Boyacá, Carrera 72 con Calle 146b, Bogotá D.C.</p>
+        <button onclick="toggleCalendario('cal2')">Ver sede</button>
+      </div>
+      <div id="cal2" class="calendario">
+        <h4>Clases disponibles</h4>
+        <div class="clase">
+          <strong>CrossFit</strong> - Martes 7:00 AM <br>
+          Profesor: Laura Medina
+          <button class="btn-inscribir">Inscribirse</button>
+        </div>
+        <div class="clase">
+          <strong>Cardio Dance</strong> - Jueves 5:00 PM <br>
+          Profesor: Andrés Pérez
+          <button class="btn-inscribir">Inscribirse</button>
+        </div>
+        <div class="clase">
+          <strong>HIIT</strong> - Sábado 10:00 AM <br>
+          Profesor: Mariana Gómez
+          <button class="btn-inscribir">Inscribirse</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEDE 3 -->
+    <div class="sede">
+      <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2b89d2" alt="Usaquén">
+      <div class="sede-info">
+        <h3>Usaquén</h3>
+        <p>📍 Cra 19 #143 – 08, Bogotá D.C.</p>
+        <button onclick="toggleCalendario('cal3')">Ver sede</button>
+      </div>
+      <div id="cal3" class="calendario">
+        <h4>Clases disponibles</h4>
+        <div class="clase">
+          <strong>Pilates</strong> - Lunes 6:00 PM <br>
+          Profesor: Sebastián Ríos
+          <button class="btn-inscribir">Inscribirse</button>
+        </div>
+        <div class="clase">
+          <strong>Spinning</strong> - Miércoles 7:00 AM <br>
+          Profesor: Natalia Vargas
+          <button class="btn-inscribir">Inscribirse</button>
+        </div>
+        <div class="clase">
+          <strong>Kick Boxing</strong> - Viernes 5:00 PM <br>
+          Profesor: Juan Herrera
+          <button class="btn-inscribir">Inscribirse</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleCalendario(id) {
+      const cal = document.getElementById(id);
+      cal.style.display = (cal.style.display === "block") ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
